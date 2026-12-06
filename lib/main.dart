@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:news_app/features/onboarding/onboarding_screen.dart';
-import 'package:news_app/features/splash/splash_screen.dart';
+import 'features/onboarding/onboarding_screen.dart';
 
 void main() {
   runApp(const MyApp());

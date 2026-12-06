@@ -1,0 +1,80 @@
+
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+
+# Generated files
+*.freezed.dart
+*.g.dart
+*.mocks.dart
+
+# Android
+.gradle/
+**/build/
+android/local.properties
+android/key.properties
+android/captures/
+android/.gradle/
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/ephemeral/
+ios/Flutter/.last_build_id
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Runner/GeneratedPluginRegistrant.*
+
+# Xcode
+DerivedData/
+*.xcuserstate
+*.moved-aside
+*.hmap
+*.dSYM
+*.dSYM.zip
+*.ipa
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.swp
+*.bak
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Credentials
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+service-account*.json
+
+# Coverage
+coverage/
+test-results/
