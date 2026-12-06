@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:news_app/core/theme/light_theme.dart';
+
 import 'features/onboarding/onboarding_screen.dart';
 
 void main() {
@@ -14,10 +16,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'News App',
-      theme: ThemeData(
-        primaryColor: Color(0xffC53030),
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.red),
-      ),
+      theme: lightTheme,
       home: OnboardingScreen(),
     );
   }
