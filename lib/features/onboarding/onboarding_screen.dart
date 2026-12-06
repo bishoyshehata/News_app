@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:news_app/features/onboarding/controllers/onboarding_controller.dart';
 import 'package:provider/provider.dart';
+import 'package:smooth_page_indicator/smooth_page_indicator.dart';
 
 import 'models/onboarding_model.dart';
 
@@ -92,24 +93,23 @@ class OnboardingScreen extends StatelessWidget {
                       OnboardingProvider value,
                       Widget? child,
                     ) {
-                      return Row(
-                        mainAxisAlignment:
-                            MainAxisAlignment.center,
-                        children: List.generate(3, (index) {
-                          return Container(
-                            decoration: BoxDecoration(
-                              color:
-                                  value.currentPage == index
-                                  ? Color(0xffC53030)
-                                  : Color(0xffD3D3D3),
-
-                              shape: BoxShape.circle,
-                            ),
-                            width: 14,
-                            height: 14,
-                            margin: EdgeInsets.all(4),
-                          );
-                        }),
+                      return SmoothPageIndicator(
+                        controller: value.pageController, // PageController
+                        count: 3,
+                        effect: ExpandingDotsEffect(
+                          dotColor: Color(0xffD3D3D3),
+                          activeDotColor: Color(0xffC53030),
+                        ), // your preferred effect
+                        onDotClicked: (index) {
+                          value.pageController
+                              .animateToPage(
+                                index,
+                                duration: Duration(
+                                  milliseconds: 500,
+                                ),
+                                curve: Curves.easeOut,
+                              );
+                        },
                       );
                     },
               ),
