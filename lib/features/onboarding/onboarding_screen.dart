@@ -20,14 +20,23 @@ class OnboardingScreen extends StatelessWidget {
                 Padding(
                   padding: const EdgeInsets.only(top: 30),
 
-                  child: Align(
-                    alignment: Alignment.centerRight,
-                    child: TextButton(
-                      onPressed: () {},
-                      child: Text("Skip"),
-                    ),
-                  ),
+                  child: index != 2
+                      ? Align(
+                          alignment: Alignment.centerRight,
+                          child: TextButton(
+                            onPressed: () {},
+                            child: Text("Skip"),
+                          ),
+                        )
+                      : Align(
+                          alignment: Alignment.centerRight,
+                          child: TextButton(
+                            onPressed: () {},
+                            child: Text(""),
+                          ),
+                        ),
                 ),
+
                 Image.asset(
                   OnboardingModel
                       .onboardingData[index]
