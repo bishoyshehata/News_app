@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:news_app/core/theme/light_theme.dart';
+import 'package:news_app/features/home/home.dart';
 
 import 'features/onboarding/onboarding_screen.dart';
 
@@ -17,7 +18,7 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       title: 'News App',
       theme: lightTheme,
-      home: OnboardingScreen(),
+      home: HomeScreen(),
     );
   }
 }
