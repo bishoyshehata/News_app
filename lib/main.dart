@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:news_app/core/theme/light_theme.dart';
-import 'package:news_app/features/home/home.dart';
+import 'package:news_app/features/home/home_screen.dart';
 
 void main() {
   runApp(const MyApp());
