@@ -1,20 +1,20 @@
-import 'package:news_app/features/home/models/articles_model.dart';
+import 'package:news_app/features/home/models/topheadlines_models/articles_model.dart';
 
-class NewsResponseModel {
+class NewsDataModel {
   final String? status;
   final int? totalResults;
   final List<ArticleModel> articles;
 
-  NewsResponseModel({
+  NewsDataModel({
     required this.status,
     required this.totalResults,
     required this.articles,
   });
 
-  factory NewsResponseModel.fromJson(
+  factory NewsDataModel.fromJson(
     Map<String, dynamic> json,
   ) {
-    return NewsResponseModel(
+    return NewsDataModel(
       status: json['status'] as String? ?? '',
       totalResults: json['totalResults'] as int? ?? 0,
       articles: (json['articles'] as List<dynamic>? ?? [])
